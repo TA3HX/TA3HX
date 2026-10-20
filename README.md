@@ -21,10 +21,10 @@ yazılımları geliştiriyorum — burada çoğunlukla amatör telsiz için.
 
 | | |
 |---|---|
-| [**aprs-agent**](https://github.com/TA3HRJ/aprs-agent) | APRS-IS server agent with a web interface and plugins: silence detection, propagation analysis and the **DMWGPT** AI gateway reachable over APRS. Live at [aprsagent.com](https://aprsagent.com) |
+| [**aprs-agent**](https://github.com/TA3HRJ/aprs-agent) | Live worldwide APRS map with regional silence (power-outage) detection, RF propagation openings and **DMWGPT**, an AI message gateway over APRS. Live at [aprsagent.com](https://aprsagent.com) |
 | [**turkey-repeaters**](https://github.com/TA3HRJ/turkey-repeaters) | Türkiye amateur radio repeater database, searchable, with CHIRP, AnyTone, GPX, KML and CSV export — [site](https://repeaters.aprsagent.com/) |
 | [**coax-cable-database**](https://github.com/TA3HRJ/coax-cable-database) | Coax cable database with datasheet-referenced attenuation for 65 cables: loss at ham bands, line calculator with SWR loss, comparison charts; Excel, SQLite and CSV — [site](https://coax.aprsagent.com/) |
-| [**amator-telsiz-egitimi**](https://github.com/TA3HRJ/amator-telsiz-egitimi) | Amatör telsizcilik sınav hazırlık seti, açıklamalı 390 soru — [site](https://sinav.aprsagent.com/) |
+| [**amator-telsiz-egitimi**](https://github.com/TA3HRJ/amator-telsiz-egitimi) | Amatör telsizcilik sınav hazırlık seti, A/B ve C sınıfları: açıklamalı 661 soru — [site](https://sinav.aprsagent.com/) |
 | [**amator-telsiz-mevzuat**](https://github.com/TA3HRJ/amator-telsiz-mevzuat) | Türkiye amatör telsiz mevzuatının tarafsız analizi, IARU/CEPT karşılaştırması ve resmi talep şablonları — [site](https://ta3hrj.github.io/amator-telsiz-mevzuat/) |
 | [**anytone-d890uv-contact-generator**](https://github.com/TA3HRJ/anytone-d890uv-contact-generator) | DMR and NXDN contact lists for the AnyTone D890UV from radioid.net — [site](https://contacts.aprsagent.com/) |
 | [**brdc-downloader**](https://github.com/TA3HRJ/brdc-downloader) | GPS broadcast ephemeris from NASA CDDIS, and PortaPack Mayhem GPS-SIM files |
