@@ -41,6 +41,6 @@ yazılımları geliştiriyorum — burada çoğunlukla amatör telsiz için.
 - **DMR:** BrandMeister ID `2863561`
 - **Bluesky:** [@ta3hx.bsky.social](https://bsky.app/profile/ta3hx.bsky.social)
 - **X:** [@ta3hx_radio](https://x.com/ta3hx_radio)
-- **E-mail:** ta3hx.radio@gmail.com
+- **E-mail:** ta3hx@hotmail.com
 
 73 de TA3HX
