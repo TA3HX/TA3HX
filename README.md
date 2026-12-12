@@ -26,11 +26,11 @@ yazılımları geliştiriyorum — burada çoğunlukla amatör telsiz için.
 | [**coax-cable-database**](https://github.com/TA3HRJ/coax-cable-database) | Coax cable database with datasheet-referenced attenuation for 65 cables: loss at ham bands, line calculator with SWR loss, comparison charts; Excel, SQLite and CSV — [site](https://coax.aprsagent.com/) |
 | [**amator-telsiz-egitimi**](https://github.com/TA3HRJ/amator-telsiz-egitimi) | Amatör telsizcilik sınav hazırlık seti, A/B ve C sınıfları: açıklamalı 661 soru — [site](https://sinav.aprsagent.com/) |
 | [**qso-ready-game**](https://github.com/TA3HRJ/qso-ready-game) | QSO Ready, a ham radio station-building game in the browser: pick a radio, power supply and antenna, wire them up and get on the air. Türkçe / English, beta — [play](https://qsoready.aprsagent.com/) |
-| [**amator-telsiz-mevzuat**](https://github.com/TA3HRJ/amator-telsiz-mevzuat) | Türkiye amatör telsiz mevzuatının tarafsız analizi, IARU/CEPT karşılaştırması ve resmi talep şablonları — [site](https://ta3hrj.github.io/amator-telsiz-mevzuat/) |
+| [**amator-telsiz-mevzuat**](https://github.com/TA3HRJ/amator-telsiz-mevzuat) | Türkiye amatör telsiz mevzuatının tarafsız analizi, IARU/CEPT karşılaştırması ve resmi talep şablonları — [site](https://mevzuat.aprsagent.com/) |
 | [**anytone-d890uv-contact-generator**](https://github.com/TA3HRJ/anytone-d890uv-contact-generator) | DMR and NXDN contact lists for the AnyTone D890UV from radioid.net — [site](https://contacts.aprsagent.com/) |
 | [**brdc-downloader**](https://github.com/TA3HRJ/brdc-downloader) | GPS broadcast ephemeris from NASA CDDIS, and PortaPack Mayhem GPS-SIM files |
 | [**jarvis**](https://github.com/TA3HRJ/jarvis) | Offline-first Turkish voice assistant with a layered intent router |
-| [**saksiag**](https://github.com/TA3HRJ/saksiag) | SaksıAğ — LoRa mesh disaster-resilient network of smart balcony planters, early concept — [site](https://ta3hrj.github.io/saksiag/) |
+| [**saksiag**](https://github.com/TA3HRJ/saksiag) | SaksıAğ — LoRa mesh disaster-resilient network of smart balcony planters, early concept — [site](https://saksiag.aprsagent.com/) |
 | [**elm-iptv**](https://github.com/TA3HRJ/elm-iptv) | IPTV player for Fire TV, Android TV, phones, tablets, Windows and Linux: plays your own Xtream Codes or M3U playlists and provides no content — [download](https://github.com/TA3HRJ/elm-iptv/releases/latest) |
 
 ## On the air and elsewhere
