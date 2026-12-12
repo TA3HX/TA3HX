@@ -1,4 +1,4 @@
-# H. Erhan Ozkan, MD | TA3HX
+# H. Erhan Ozkan, MD
 
 > **My callsign has been TA3HX since 16 September 2026, formerly TA3HRJ.**
 > On 12 December 2026 this GitHub account was renamed from `TA3HRJ` to `TA3HX`;
